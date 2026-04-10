@@ -1,0 +1,25 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:escrow;DB_CLOSE_DELAY=-1;DATABASE_TO_UPPER=false
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: false
+  flyway:
+    enabled: false
+  ai:
+    openai:
+      api-key: test-key
+      chat:
+        options:
+          model: gpt-4o-mini
+
+app:
+  ai:
+    provider: NONE
+
+openai:
+  api-key: test-key
